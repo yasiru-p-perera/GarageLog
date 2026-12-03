@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="asphalt">#1B1D21</color>
+    <color name="asphalt_2">#24272C</color>
+    <color name="amber">#F2A900</color>
+    <color name="rust">#B23A2E</color>
+    <color name="paper">#F5F3EE</color>
+    <color name="ash">#9AA0A8</color>
+    <color name="outline">#3A3E45</color>
+    <color name="error_text">#F2766A</color>
+    <color name="status_valid">#5FBF8A</color>
+    <color name="amber_container">#3D3000</color>
+</resources>

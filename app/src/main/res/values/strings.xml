@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">GarageLog</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_vehicles">Vehicles</string>
+    <string name="nav_log">Log</string>
+
+    <string name="dashboard_due_soon">Due soon</string>
+    <string name="dashboard_total_spent">Total spent</string>
+    <string name="dashboard_total_caption">All entries, this vehicle</string>
+    <string name="dashboard_mileage">Mileage</string>
+    <string name="dashboard_entries">Entries</string>
+    <string name="dashboard_add_entry">Add entry</string>
+    <string name="dashboard_legal">Legal data</string>
+    <string name="dashboard_nothing_due">Nothing due soon</string>
+    <string name="dashboard_empty_title">No vehicle yet</string>
+    <string name="dashboard_empty_hint">Add your first vehicle to start tracking.</string>
+    <string name="dashboard_add_vehicle">Add vehicle</string>
+    <string name="dashboard_choose_vehicle">Choose vehicle</string>
+    <string name="km_format">%1$,d km</string>
+    <string name="coming_soon">Coming in the next step</string>
+
+    <string name="due_insurance">Insurance</string>
+    <string name="due_licence">Revenue licence</string>
+    <string name="due_emission">Emission test</string>
+    <string name="due_service">Next service</string>
+
+    <string name="status_valid">Valid</string>
+    <string name="status_expiring">Expiring</string>
+    <string name="status_expired">Expired</string>
+    <string name="status_overdue">Overdue</string>
+    <string name="status_not_set">Not set</string>
+
+    <string name="due_not_set">Not set</string>
+    <string name="due_today">Expires today</string>
+    <string name="due_on_date">Expires %1$s</string>
+    <string name="service_due_today">Due today</string>
+    <string name="service_due_on_date">Due %1$s</string>
+    <string name="service_or_at_km"> · or at %1$,d km</string>
+
+    <plurals name="due_expired_days">
+        <item quantity="one">Expired %1$d day ago</item>
+        <item quantity="other">Expired %1$d days ago</item>
+    </plurals>
+    <plurals name="due_in_days">
+        <item quantity="one">Expires in %1$d day</item>
+        <item quantity="other">Expires in %1$d days</item>
+    </plurals>
+    <plurals name="service_overdue_days">
+        <item quantity="one">Overdue by %1$d day</item>
+        <item quantity="other">Overdue by %1$d days</item>
+    </plurals>
+    <plurals name="service_due_in_days">
+        <item quantity="one">Due in %1$d day</item>
+        <item quantity="other">Due in %1$d days</item>
+    </plurals>
+
+    <string name="vehicles_title">Vehicles</string>
+    <string name="vehicles_empty">No vehicles yet. Tap + to add one.</string>
+    <string name="vehicle_add_title">Add vehicle</string>
+    <string name="vehicle_edit_title">Edit vehicle</string>
+    <string name="hint_nickname">Nickname</string>
+    <string name="hint_type">Type</string>
+    <string name="hint_make">Make</string>
+    <string name="hint_model">Model</string>
+    <string name="hint_year">Year</string>
+    <string name="hint_mileage">Mileage (km)</string>
+    <string name="hint_insurance">Insurance expiry (optional)</string>
+    <string name="hint_licence">Revenue licence expiry (optional)</string>
+    <string name="clear">Clear</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="delete_vehicle_title">Delete vehicle?</string>
+    <string name="delete_vehicle_message">This also deletes all of its log entries and can\'t be undone.</string>
+    <string name="error_required">Required</string>
+    <string name="error_year">Enter a valid year</string>
+    <string name="error_mileage">Enter a valid mileage</string>
+    <string name="pick_date">Select date</string>
+
+    <string-array name="vehicle_types">
+        <item>Car</item>
+        <item>Motorbike</item>
+        <item>Three-wheeler</item>
+        <item>Van</item>
+        <item>Other</item>
+    </string-array>
+
+
+    <string name="log_title">Maintenance Log</string>
+    <string name="log_empty">No entries found. Tap + to add your first entry.</string>
+    <string name="log_total">Total expenditure</string>
+    <string name="log_add">Add log entry</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_service">Service</string>
+    <string name="filter_repair">Repair</string>
+    <string name="filter_fuel">Fuel</string>
+    <string name="filter_other">Other</string>
+
+
+    <string name="entry_add_title">Add Log Entry</string>
+    <string name="entry_edit_title">Edit Log Entry</string>
+
+    <string name="entry_type">Entry Type</string>
+    <string name="entry_date">Date</string>
+    <string name="entry_title">Title / Description</string>
+    <string name="entry_mileage">Mileage (km)</string>
+    <string name="entry_cost">Cost</string>
+    <string name="entry_workshop">Workshop (optional)</string>
+    <string name="entry_next_due_date">Next Service Date (optional)</string>
+    <string name="entry_next_due_mileage">Next Service Mileage (optional)</string>
+    <string name="entry_notes">Notes (optional)</string>
+
+    <string name="error_cost">Enter a valid cost (0 or more)</string>
+    <string name="error_below_max_mileage">Mileage cannot be below the highest recorded mileage</string>
+
+    <string name="delete_entry_title">Delete entry?</string>
+    <string name="delete_entry_message">Are you sure you want to delete this log entry? This action cannot be undone.</string>
+
+    <string-array name="entry_types">
+        <item>Service</item>
+        <item>Repair</item>
+        <item>Fuel</item>
+        <item>Insurance</item>
+        <item>Parts</item>
+        <item>Other</item>
+    </string-array>
+
+</resources>
